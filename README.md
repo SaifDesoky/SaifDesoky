@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://saifdesoky.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-C1923F?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/saif-desoky"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="mailto:desokysaif99@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
