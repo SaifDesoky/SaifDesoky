@@ -18,6 +18,18 @@ I'm a Computer Engineering student at **Modern Academy for Engineering**, gradua
 
 ## Featured Projects
 
+### [NAJDA](https://github.com/youssefry01/najda) · Graduation Project
+
+A bilingual emergency response platform that connects citizens, dispatchers, responders and hospitals around one shared incident. Built by a team of nine as an academic project; it is not a live emergency service.
+
+**My part: the web console**
+
+- One workspace for dispatchers, hospital staff, facility managers and admins, with each role seeing only its own work
+- Live updates over WebSocket, so screens refresh as incidents change
+- Full English and Arabic support with a true right-to-left layout
+
+`Next.js` `React` `TypeScript` `TanStack Query` `Tailwind CSS` `MapLibre`
+
 ### [Printova](https://github.com/SaifDesoky/printova)
 
 A full-stack platform for selling printer spare parts and managing maintenance requests, built with a teammate.
@@ -42,9 +54,9 @@ A machine learning project that sorts flights into four price categories, from c
 
 | Area | Technologies |
 |---|---|
-| **Languages** | Java, Python, JavaScript, C++, PHP |
+| **Languages** | Java, Python, JavaScript, TypeScript, C++, PHP |
 | **Backend** | Spring Boot, Spring Security, REST APIs, Maven |
-| **Frontend** | React, HTML, CSS |
+| **Frontend** | React, Next.js, Tailwind CSS, HTML, CSS |
 | **Databases** | PostgreSQL, MySQL |
 | **Machine learning** | scikit-learn, Pandas, NumPy, Streamlit |
 | **Tools** | Git, GitHub, Postman, VS Code |
