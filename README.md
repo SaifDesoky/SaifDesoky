@@ -22,13 +22,14 @@ I'm a Computer Engineering student at **Modern Academy for Engineering**, gradua
 
 A bilingual emergency response platform that connects citizens, dispatchers, responders and hospitals around one shared incident. Built by a team of nine as an academic project; it is not a live emergency service.
 
-**My part: the web console**
+**My part: the web console and deployment**
 
 - One workspace for dispatchers, hospital staff, facility managers and admins, with each role seeing only its own work
 - Live updates over WebSocket, so screens refresh as incidents change
 - Full English and Arabic support with a true right-to-left layout
+- Backend and AI services deployed on a VPS with Docker, with automatic updates and rollback if a release fails
 
-`Next.js` `React` `TypeScript` `TanStack Query` `Tailwind CSS` `MapLibre`
+`Next.js` `React` `TypeScript` `TanStack Query` `Tailwind CSS` `MapLibre` `Docker`
 
 ### [Printova](https://github.com/SaifDesoky/printova)
 
@@ -59,4 +60,4 @@ A machine learning project that sorts flights into four price categories, from c
 | **Frontend** | React, Next.js, Tailwind CSS, HTML, CSS |
 | **Databases** | PostgreSQL, MySQL |
 | **Machine learning** | scikit-learn, Pandas, NumPy, Streamlit |
-| **Tools** | Git, GitHub, Postman, VS Code |
+| **Tools** | Git, GitHub, Docker, Postman, VS Code |
