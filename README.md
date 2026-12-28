@@ -1,25 +1,22 @@
-<h1 align="center">Saif Desoky</h1>
-
 <p align="center">
-  <b>Computer Engineering Student · Backend-Focused Full-Stack Developer</b><br>
-  Java &amp; Spring Boot · React · Applied Machine Learning
+  <a href="https://saifdesoky.github.io/"><img src="assets/hero.svg" width="100%" alt="Saif Desoky, full-stack developer and computer engineering student"></a>
 </p>
 
 <p align="center">
-  <a href="https://saifdesoky.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-C1923F?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/saif-desoky"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:desokysaif99@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://saifdesoky.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-E3BD62?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/saif-desoky"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-14110A?style=for-the-badge"></a>
+  <a href="mailto:desokysaif99@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-14110A?style=for-the-badge&logo=gmail&logoColor=E3BD62"></a>
 </p>
-
-## About
 
 I'm a Computer Engineering student at **Modern Academy for Engineering**, graduating in 2027. I build web applications with Java, Spring Boot and React, and I also work on machine learning projects in Python.
 
 **I'm looking for internships in software engineering, AI/ML and data.**
 
-## Featured Projects
+## Projects
 
-### [NAJDA](https://github.com/youssefry01/najda) · Graduation Project
+<a href="https://github.com/youssefry01/najda"><img src="assets/najda.svg" width="100%" alt="NAJDA: a fire truck follows a map of Cairo to an incident while a phone shows each step of the response"></a>
+
+### [NAJDA](https://github.com/youssefry01/najda)
 
 A bilingual emergency response platform that connects citizens, dispatchers, responders and hospitals around one shared incident. Built by a team of nine as an academic project; it is not a live emergency service.
 
@@ -32,6 +29,10 @@ A bilingual emergency response platform that connects citizens, dispatchers, res
 
 `Next.js` `React` `TypeScript` `TanStack Query` `Tailwind CSS` `MapLibre` `Docker`
 
+<br>
+
+<a href="https://github.com/SaifDesoky/printova"><img src="assets/printova.svg" width="100%" alt="Printova: a printer prints what customers, managers, delivery staff and technicians can do"></a>
+
 ### [Printova](https://github.com/SaifDesoky/printova)
 
 A full-stack platform for selling printer spare parts and managing maintenance requests, built with a teammate.
@@ -41,6 +42,10 @@ A full-stack platform for selling printer spare parts and managing maintenance r
 - Catalog, stock, suppliers, cart, orders and payments
 
 `Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `React` `Tailwind CSS` `Docker`
+
+<br>
+
+<a href="https://github.com/SaifDesoky/airline-price-project"><img src="assets/airline.svg" width="100%" alt="Airline prices: three planes race to each model's accuracy. Random Forest 90.7%, Decision Tree 88.8%, Logistic Regression 73.9%"></a>
 
 ### [Airline Ticket Price Classification](https://github.com/SaifDesoky/airline-price-project)
 
@@ -52,13 +57,6 @@ A machine learning project that sorts flights into four price categories, from c
 
 `Python` `scikit-learn` `Pandas` `Streamlit`
 
-## Tech Stack
+## Skills
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Java, Python, JavaScript, TypeScript, C++, PHP |
-| **Backend** | Spring Boot, Spring Security, REST APIs, Maven |
-| **Frontend** | React, Next.js, Tailwind CSS, HTML, CSS |
-| **Databases** | PostgreSQL, MySQL |
-| **Machine learning** | scikit-learn, Pandas, NumPy, Streamlit |
-| **Tools** | Git, GitHub, Docker, Postman, VS Code |
+<img src="assets/skills.svg" width="100%" alt="Languages: Java, Python, JavaScript, TypeScript, C++, PHP. Backend: Spring Boot, Spring Security, REST APIs, Maven. Frontend: React, Next.js, Tailwind CSS, HTML, CSS. Databases: PostgreSQL, MySQL. Machine learning: scikit-learn, Pandas, NumPy, Streamlit. Tools: Git, GitHub, Docker, Postman, VS Code">
