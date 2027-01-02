@@ -31,6 +31,20 @@ A bilingual emergency response platform that connects citizens, dispatchers, res
 
 <br>
 
+<a href="https://saifdesoky.github.io/dispatch-lab/"><img src="assets/dispatch.svg" width="100%" alt="Dispatch Lab: three ambulances show their drive times and the nearest one drives to the call"></a>
+
+### [Dispatch Lab](https://github.com/SaifDesoky/dispatch-lab)
+
+When an emergency call comes in, which ambulance should go? A simulator that runs the same calls through three dispatch rules. **[Try it live](https://saifdesoky.github.io/dispatch-lab/)**
+
+- Finds the quickest drive with Dijkstra's algorithm on a city of 510 junctions
+- Event-driven engine that plays a full day in milliseconds
+- In this model, going from 8 units to 10 cut the nine-in-ten response time from 15.4 to 7.9 minutes, while a more careful rule barely helped
+
+`TypeScript` `Vite` `Vitest` `GitHub Actions`
+
+<br>
+
 <a href="https://github.com/SaifDesoky/printova"><img src="assets/printova.svg" width="100%" alt="Printova: a printer prints what customers, managers, delivery staff and technicians can do"></a>
 
 ### [Printova](https://github.com/SaifDesoky/printova)
@@ -42,6 +56,20 @@ A full-stack platform for selling printer spare parts and managing maintenance r
 - Catalog, stock, suppliers, cart, orders and payments
 
 `Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `React` `Tailwind CSS` `Docker`
+
+<br>
+
+<a href="https://github.com/SaifDesoky/stock-hold"><img src="assets/stock.svg" width="100%" alt="Stock Hold: checking stock first and taking it later oversells, while doing both in one step sells exactly 50 items"></a>
+
+### [Stock Hold](https://github.com/SaifDesoky/stock-hold)
+
+A small service that stops a shop from selling the last item twice. It sets stock aside while a customer pays, and puts it back on sale if they don't.
+
+- Checks and takes stock in one database update, so two buyers cannot get the same item
+- Retrying a request returns the same hold instead of a second one
+- Tested with 200 buyers at once for 50 items, on H2 and on PostgreSQL
+
+`Java 21` `Spring Boot` `PostgreSQL` `Flyway` `JUnit` `Docker`
 
 <br>
 
